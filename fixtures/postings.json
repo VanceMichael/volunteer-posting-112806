@@ -1,0 +1,35 @@
+{
+  "positions": [
+    {
+      "id": "C01",
+      "station": "XA",
+      "need": "language-a",
+      "bed": "BA1",
+      "filled": "V1"
+    },
+    {
+      "id": "C12",
+      "station": "XB",
+      "need": "language-b",
+      "bed": "BB8",
+      "filled": "V2"
+    }
+  ],
+  "people": [
+    {
+      "id": "V1",
+      "skills": [
+        "language-a",
+        "language-b"
+      ]
+    },
+    {
+      "id": "V2",
+      "skills": [
+        "language-a",
+        "language-b"
+      ]
+    }
+  ],
+  "policy": "服务日按当地日期且同一志愿者至多归一站，已批准调动的途中服务间隔前两天走项目办保障，每日 6500 分。到离岗出现重叠，以项目办核实为准。交通费用按票据对应本人、行程和币种发放，不当作已发服务补助。"
+}

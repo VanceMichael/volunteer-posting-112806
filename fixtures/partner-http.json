@@ -1,0 +1,46 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/housing/rooms/BB8",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "available": true,
+            "hold": "OXB"
+          }
+        ],
+        [
+          200,
+          {
+            "available": false,
+            "reason": "maintenance",
+            "withdrawn": "OXB"
+          }
+        ]
+      ],
+      "notes": "站点宿管对本地床位做就绪与撤回确认，其他站点不可代为确认。"
+    },
+    {
+      "method": "GET",
+      "path": "/fund/payments/V1-DEC",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "receipt": "FY8",
+            "person": "V1",
+            "yearMonth": "2026-12",
+            "posted": true,
+            "serviceFen": 195000,
+            "travelFen": 19200
+          }
+        ]
+      ],
+      "notes": "月度凭证区分已入账服务补助和交通费。"
+    }
+  ]
+}

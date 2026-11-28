@@ -1,0 +1,58 @@
+[
+  {
+    "kind": "swap",
+    "ref": "MV9",
+    "people": [
+      "V1",
+      "V2"
+    ],
+    "posts": [
+      "C01",
+      "C12"
+    ],
+    "aim": "2026-12-28"
+  },
+  {
+    "kind": "offer",
+    "ref": "OXA",
+    "move": "MV9",
+    "post": "C01",
+    "volunteer": "V2",
+    "bed": "BA1",
+    "expires": "2026-12-29"
+  },
+  {
+    "kind": "offer",
+    "ref": "OXB",
+    "move": "MV9",
+    "post": "C12",
+    "volunteer": "V1",
+    "bed": "BB8",
+    "expires": "2026-12-29"
+  },
+  {
+    "kind": "arrived",
+    "ref": "AXB",
+    "move": "MV9",
+    "person": "V1",
+    "site": "XB",
+    "on": "2026-12-29"
+  },
+  {
+    "kind": "departed",
+    "ref": "DXA",
+    "move": "MV9",
+    "person": "V1",
+    "site": "XA",
+    "on": "2026-12-30"
+  },
+  {
+    "kind": "depart_corrected",
+    "ref": "DXA2",
+    "supersedes": "DXA",
+    "move": "MV9",
+    "person": "V1",
+    "site": "XA",
+    "on": "2026-12-27"
+  }
+]
